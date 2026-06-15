@@ -1,0 +1,25 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme) prefix(tw);
+@import "tailwindcss/utilities.css" layer(utilities) prefix(tw);
+
+@theme {
+  --color-mine: rebeccapurple;
+}
+
+@layer components {
+  div.invalid-intellisense {
+    color: var(--color-red-500);
+  }
+
+  div.missing-intellisense {
+    color: var(--tw-color-red-500);
+  }
+
+  div.invalid-intellisense-custom-var {
+    color: var(--color-mine);
+  }
+
+  div.missing-intellisense-custom-var {
+    color: var(--tw-color-mine);
+  }
+}
